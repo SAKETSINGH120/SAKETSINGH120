@@ -9,12 +9,6 @@ Full Stack Developer based in Noida, India. I work mostly with React, Node.js an
 - **Matchmaking platform** – Node.js backend with real-time features over Socket.io, plus a React admin panel.
 - **Crypto exchange** – the trading UI for spot, futures and options, with live order book and prices over WebSockets.
 
-Most of this is client work, so the code is private.
-
-### Side project
-
-**[Relay API](https://github.com/SAKETSINGH120/s1BE)** – the backend for a Postman-style API client. Auth, workspaces, collections, environments, request history and a request engine with SSRF protection. Tested with Vitest and Supertest.
-
 ### Tech I use
 
 **Frontend:** React, TypeScript, Redux, Zustand, Tailwind CSS, Material UI, Ant Design
